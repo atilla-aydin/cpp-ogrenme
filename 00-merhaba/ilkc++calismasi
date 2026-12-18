@@ -1,7 +1,7 @@
 #include <iostream>
 
 int main () {
-    std::cout << "Main versiyonu" << std::endl;
+    std::cout << "Merhaba ben ati" << std::endl;
     std::cout << "Okulum Marmara Üniversitesi" << "\n" ;
     std::cout << "Hedefim Baykar firmasında gömülü sistemler çalışanı olmayı hedefliyorum." << "\n";
     std::cout << "Bu sene mezun olacağım ve bu yaz zorunlu staj görevimi yapacağım." << "\n";
