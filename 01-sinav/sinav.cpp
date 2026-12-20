@@ -5,5 +5,6 @@ int main() {
     std::cout << "Merhaba" << std::endl;
     std::cout << "Adim Atilla" << std::endl;
     std::cout << "Hedefim Baykar" << std::endl;
+    std::cout << "Umarım başarılı olurum" << std::endl;
     return 0;
 }
