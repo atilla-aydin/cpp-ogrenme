@@ -1,0 +1,9 @@
+#include <iostream>
+
+int main() {
+    //BU benim ilk sınav programım
+    std::cout << "Merhaba" << std::endl;
+    std::cout << "Adim Atilla" << std::endl;
+    std::cout << "Hedefim Baykar" << std::endl;
+    return 0;
+}
