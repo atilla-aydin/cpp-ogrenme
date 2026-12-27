@@ -10,12 +10,17 @@ int main(){
 	int toplam {a+b};
 	int fark {a-b};
 	int carpim {a*b};
-	int bölüm {a/b};
+	
 	std::cout << "Toplamı : " << toplam << '\n'; 
 	std::cout << "Farkı : " << fark << '\n';
 	std::cout << "Çarpımları : " << carpim << '\n';
-	std::cout << "Bölümleri : " << bölüm << '\n';
-
+	
+	if (b == 0) {
+		std::cout << "Sıfıra bölünmez !\n";
+	} else { 
+		int bolum {a/b};
+		std::cout << "Bölümleri : " << bolum << '\n';
+}
 	return 0;
 
 }
